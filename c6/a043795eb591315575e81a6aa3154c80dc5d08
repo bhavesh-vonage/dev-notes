@@ -1,0 +1,14 @@
+prompts/kiro/codebase-audit-agents-md.md
+  h_726bc85837a7c6 1-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c6a043795eb591315575e81a6aa3154c80dc5d08",
+  "prompts": {},
+  "humans": {
+    "h_726bc85837a7c6": {
+      "author": "Bhavesh Shah <bhavesh.shah@vonage.com>"
+    }
+  }
+}
